@@ -1,4 +1,4 @@
-## Modified Versions of Output Functions
+## Modified Libft Functions
 
 Some existing functions in **libft** have been modified to address specific requirements of this project.  
 These updates provide additional functionality or control over the output process.  
