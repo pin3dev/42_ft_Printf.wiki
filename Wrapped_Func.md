@@ -18,6 +18,6 @@ Similar principles as their original `libc`, prints the integer `n`, but in addi
 
 <p align="center">
 <a href="https://github.com/pin3dev/42_ft_Printf/wiki/Home"> Previous ⬅️ </a>• 
-<a href="#Modified_Libft_Functions"> Top ⬆️ </a>• 
+<a href="#"> Top ⬆️ </a>• 
 <a href="https://github.com/pin3dev/42_ft_Printf/wiki/next">Next ➡️ </a>
 </p>
