@@ -3,3 +3,4 @@
      - [[Unsig]]
      - [[ft_Printf]]
      - [[Pointer]]
+     - [[Hex]]
