@@ -46,3 +46,9 @@ int printed = print_unsig(12345); // Prints "12345" and returns 5
 > Uses `unsig_number(n)` to calculate the number of digits in the unsigned integer `n`.  
 > Allocates memory to store the string representation of `n`. After conversion, the string is printed, and the allocated memory is freed.  
 > Uses `write()` from `<unistd.h>` to print the string to standard output.  
+
+<p align="center">
+<a href="https://github.com/pin3dev/42_ft_Printf/wiki/Pointer> Previous ⬅️ </a>• 
+<a href="#"> Top ⬆️ </a>• 
+<a href="https://github.com/pin3dev/42_ft_Printf/wiki/Utils">Next ➡️ </a>
+</p>
