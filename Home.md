@@ -44,5 +44,5 @@ This project is part of the 42 curriculum and serves as the foundation for under
 
 
 <p align="center">
-<a href="https://github.com/pin3dev/42_ft_Printf/wiki/Utils">Next ➡️</a>
+<a href="https://github.com/pin3dev/42_ft_Printf/wiki/ft_Printf">Next ➡️</a>
 </p>
