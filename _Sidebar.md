@@ -1,9 +1,9 @@
 - [[Home]]
-  - inc
-     - [[Includes]]
   - src
      - [[ft_Printf]]
      - [[Hex]]
      - [[Pointer]]
      - [[Unsig]]
      - [[Utils]]
+  - inc
+     - [[Includes]]
