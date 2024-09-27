@@ -48,7 +48,7 @@ int printed = print_unsig(12345); // Prints "12345" and returns 5
 > Uses `write()` from `<unistd.h>` to print the string to standard output.  
 
 <p align="center">
-<a href="https://github.com/pin3dev/42_ft_Printf/wiki/Pointer> Previous ⬅️ </a>• 
+<a href="https://github.com/pin3dev/42_ft_Printf/wiki/Pointer>Previous ⬅️ </a>• 
 <a href="#"> Top ⬆️ </a>• 
 <a href="https://github.com/pin3dev/42_ft_Printf/wiki/Utils">Next ➡️ </a>
 </p>
