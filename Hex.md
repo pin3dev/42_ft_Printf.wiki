@@ -49,3 +49,9 @@ int printed_upper = print_hex_varargs('X', 255); // Prints "FF" and returns 2
 > Calls `print_hex_rec` to recursively convert and print the number in hexadecimal format.  
 > Supports both lowercase ('x') and uppercase ('X') hexadecimal formats based on the `c` parameter.  
 > If `n == 0`, `print_hex_rec` will handle the printing of `"0"`.  
+
+<p align="center">
+<a href="https://github.com/pin3dev/42_ft_Printf/wiki/ft_Printf"> Previous ⬅️ </a>• 
+<a href="#"> Top ⬆️ </a>• 
+<a href="https://github.com/pin3dev/42_ft_Printf/wiki/Pointer">Next ➡️ </a>
+</p>
