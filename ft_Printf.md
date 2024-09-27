@@ -45,3 +45,9 @@ int printed = ck_format(args, 'd'); // Processes and prints the integer from the
 #### **Specifics:**
 
 > Supports format specifiers for integers (`%d`), characters (`%c`), strings (`%s`), unsigned integers (`%u`), pointers (`%p`), and hexadecimal (`%x` and `%X`).
+
+<p align="center">
+<a href="https://github.com/pin3dev/42_ft_Printf/wiki"> Previous ⬅️ </a>• 
+<a href="#"> Top ⬆️ </a>• 
+<a href="https://github.com/pin3dev/42_ft_Printf/wiki/Hex">Next ➡️ </a>
+</p>
