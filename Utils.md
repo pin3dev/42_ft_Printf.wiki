@@ -34,7 +34,7 @@ Similar principles as their original `libc`, prints the integer `n`, but in addi
 > This modification allows these utility functions to provide additional control, making them more versatile while maintaining the simplicity of their core behavior.  
 
 <p align="center">
-<a href="https://github.com/pin3dev/42_ft_Printf/wiki/Home"> Previous ⬅️ </a>• 
+<a href="https://github.com/pin3dev/42_ft_Printf/wiki/Unsig"> Previous ⬅️ </a>• 
 <a href="#"> Top ⬆️ </a>• 
-<a href="https://github.com/pin3dev/42_ft_Printf/wiki/next">Next ➡️ </a>
+<a href="https://github.com/pin3dev/42_ft_Printf/wiki/Includes">Next ➡️ </a>
 </p>
