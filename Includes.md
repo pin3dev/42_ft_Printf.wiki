@@ -25,3 +25,8 @@ print_hex('X', 12345);   // Prints "3039" in uppercase
 > Calls the `print_hex_varargs()` function, passing the format specifier (`c`) and the properly cast number.  
 > Works for both `unsigned int` and `unsigned long long` types without requiring manual casting by the user.  
 > Automatically casts smaller integers (32-bit) to `unsigned long long`, ensuring compatibility with `print_hex_varargs()` function.  
+
+<p align="center">
+<a href="https://github.com/pin3dev/42_ft_Printf/wiki/Utils"> Previous ⬅️ </a>• 
+<a href="#"> Top ⬆️ </a>• 
+</p>
